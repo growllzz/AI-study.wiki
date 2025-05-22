@@ -96,7 +96,7 @@ Webhook 연동 | API 없이도 외부 시스템과 연동 가능
 </ul>
 </li>
 </ul>
-<!-- notionvc: fb9f0665-9d73-491a-94a3-d1b87bd36f4a --><!--EndFragment-->
+<!-- notionvc: c66289e0-2cd3-4865-8207-2f1b55378f9f --><!--EndFragment-->
 </body>
 </html>### n8n & Docker의 개념 정리
 
