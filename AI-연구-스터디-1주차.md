@@ -1,8 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><h3>n8n &amp; Docker의 개념 정리</h3>
-<hr>
-<h2>⚙️ n8n이란?</h2>
+<!--StartFragment--><h2>⚙️ n8n이란?</h2>
 <ul>
 <li>*n8n (node for node)**은 워크플로우 자동화 도구입니다. Zapier, Integromat(현 <a href="http://Make.com">Make.com</a>)과 비슷하지만, <strong>오픈소스</strong>이기 때문에 <strong>자체 서버에 설치해서 자유롭게 사용</strong>할 수 있습니다.</li>
 </ul>
@@ -96,13 +94,9 @@ Webhook 연동 | API 없이도 외부 시스템과 연동 가능
 </ul>
 </li>
 </ul>
-<!-- notionvc: c66289e0-2cd3-4865-8207-2f1b55378f9f --><!--EndFragment-->
+<!-- notionvc: b4d0e2c6-14f4-4897-81e0-5d3bcdd93dd3 --><!--EndFragment-->
 </body>
-</html>### n8n & Docker의 개념 정리
-
----
-
-## ⚙️ n8n이란?
+</html>## ⚙️ n8n이란?
 
 - *n8n (node for node)**은 워크플로우 자동화 도구입니다. Zapier, Integromat(현 [Make.com](http://make.com/))과 비슷하지만, **오픈소스**이기 때문에 **자체 서버에 설치해서 자유롭게 사용**할 수 있습니다.
 
