@@ -1,6 +1,6 @@
 ## ⚙️ n8n이란?
 
-- *n8n (node for node)**은 워크플로우 자동화 도구입니다. Zapier, Integromat(현 [Make.com](http://make.com/))과 비슷하지만, **오픈소스**이기 때문에 **자체 서버에 설치해서 자유롭게 사용**할 수 있습니다.
+- n8n (node for node)은 워크플로우 자동화 도구입니다. Zapier, Make.com(http://make.com/)(구 Integromat)과 비슷하지만, *오픈소스*이기 때문에 **자체 서버에 설치해서 자유롭게 사용할 수 있습니다.
 
 ---
 
