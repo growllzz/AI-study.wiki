@@ -4,9 +4,42 @@
 <hr>
 <h2>⚙️ n8n이란?</h2>
 <ul>
-<li>
-<p>*n8n (node for node)**은 워크플로우 자동화 도구입니다. Zapier, Integromat(현 <a href="http://Make.com">Make.com</a>)과 비슷하지만, <strong>오픈소스</strong>이기 때문에 <strong>자체 서버에 설치해서 자유롭게 사용</strong>할 수 있습니다.</p>
-</li>
+<li>*n8n (node for node)**은 워크플로우 자동화 도구입니다. Zapier, Integromat(현 <a href="http://Make.com">Make.com</a>)과 비슷하지만, <strong>오픈소스</strong>이기 때문에 <strong>자체 서버에 설치해서 자유롭게 사용</strong>할 수 있습니다.</li>
+</ul>
+<hr>
+<h3>주요 특징:</h3>
+<ul>
+<li><strong>노코드 기반</strong>: 블록을 드래그 앤 드롭해서 워크플로우를 구성.</li>
+<li><strong>100개 이상 서비스 지원</strong>: 이메일, Slack, Google Sheets, MySQL 등과 연결 가능.</li>
+<li><strong>조건 분기, 루프 등 고급 로직</strong> 지원.</li>
+<li><strong>자체 호스팅 가능</strong>: Docker 등을 활용해 직접 설치 가능.</li>
+<li><strong>무료</strong>로 대부분의 기능 사용 가능 (유료 SaaS도 있음).</li>
+</ul>
+<h3>예시:</h3>
+<ul>
+<li>Gmail에서 특정 메일이 오면 자동으로 Google Sheets에 내용 기록.</li>
+<li>Shopify 주문 발생 시 Slack에 알림 전송.</li>
+<li>일정 시간마다 API에서 데이터를 받아서 데이터베이스에 저장.</li>
+</ul>
+<hr>
+<h2>✅ Docker란?</h2>
+<p><strong>Docker</strong>는 응용 프로그램을 <strong>컨테이너(container)</strong> 라는 독립된 환경에서 실행할 수 있게 해주는 툴입니다. 일종의 <strong>가상화 기술</strong>이지만, 더 가볍고 빠릅니다.</p>
+<h3>주요 개념:</h3>
+<ul>
+<li><strong>이미지(Image)</strong>: 실행할 프로그램과 그 환경이 포함된 파일.</li>
+<li><strong>컨테이너(Container)</strong>: 이미지가 실행되는 실제 인스턴스.</li>
+<li><strong>Dockerfile</strong>: 이미지를 만들기 위한 설정 파일.</li>
+<li><strong>Docker Hub</strong>: 이미지 저장소(예: <code>n8nio/n8n</code>).</li>
+</ul>
+<h3>왜 Docker를 쓰나?</h3>
+<ul>
+<li>어떤 환경에서도 <strong>일관되게 실행</strong> 가능.</li>
+<li>설치가 간단함: <code>docker run ...</code> 한 줄이면 실행됨.</li>
+<li>여러 앱을 <strong>서로 격리</strong>해서 동시에 실행 가능.</li>
+</ul>
+<hr>
+<h3>알아두면 좋을 내용</h3>
+<ul>
 <li>
 <p>Zepier</p>
 <p>Zapier에서 자동화된 작업 단위를 ‘Zap’ 이라고 부릅니다.</p>
@@ -63,39 +96,7 @@ Webhook 연동 | API 없이도 외부 시스템과 연동 가능
 </ul>
 </li>
 </ul>
-<hr>
-<h3>주요 특징:</h3>
-<ul>
-<li><strong>노코드 기반</strong>: 블록을 드래그 앤 드롭해서 워크플로우를 구성.</li>
-<li><strong>100개 이상 서비스 지원</strong>: 이메일, Slack, Google Sheets, MySQL 등과 연결 가능.</li>
-<li><strong>조건 분기, 루프 등 고급 로직</strong> 지원.</li>
-<li><strong>자체 호스팅 가능</strong>: Docker 등을 활용해 직접 설치 가능.</li>
-<li><strong>무료</strong>로 대부분의 기능 사용 가능 (유료 SaaS도 있음).</li>
-</ul>
-<h3>예시:</h3>
-<ul>
-<li>Gmail에서 특정 메일이 오면 자동으로 Google Sheets에 내용 기록.</li>
-<li>Shopify 주문 발생 시 Slack에 알림 전송.</li>
-<li>일정 시간마다 API에서 데이터를 받아서 데이터베이스에 저장.</li>
-</ul>
-<hr>
-<h2>✅ Docker란?</h2>
-<p><strong>Docker</strong>는 응용 프로그램을 <strong>컨테이너(container)</strong> 라는 독립된 환경에서 실행할 수 있게 해주는 툴입니다. 일종의 <strong>가상화 기술</strong>이지만, 더 가볍고 빠릅니다.</p>
-<h3>주요 개념:</h3>
-<ul>
-<li><strong>이미지(Image)</strong>: 실행할 프로그램과 그 환경이 포함된 파일.</li>
-<li><strong>컨테이너(Container)</strong>: 이미지가 실행되는 실제 인스턴스.</li>
-<li><strong>Dockerfile</strong>: 이미지를 만들기 위한 설정 파일.</li>
-<li><strong>Docker Hub</strong>: 이미지 저장소(예: <code>n8nio/n8n</code>).</li>
-</ul>
-<h3>왜 Docker를 쓰나?</h3>
-<ul>
-<li>어떤 환경에서도 <strong>일관되게 실행</strong> 가능.</li>
-<li>설치가 간단함: <code>docker run ...</code> 한 줄이면 실행됨.</li>
-<li>여러 앱을 <strong>서로 격리</strong>해서 동시에 실행 가능.</li>
-</ul>
-<hr>
-<!-- notionvc: a0c30cf1-d35c-45ad-adda-24b9686ecfd2 --><!--EndFragment-->
+<!-- notionvc: fb9f0665-9d73-491a-94a3-d1b87bd36f4a --><!--EndFragment-->
 </body>
 </html>### n8n & Docker의 개념 정리
 
@@ -104,6 +105,45 @@ Webhook 연동 | API 없이도 외부 시스템과 연동 가능
 ## ⚙️ n8n이란?
 
 - *n8n (node for node)**은 워크플로우 자동화 도구입니다. Zapier, Integromat(현 [Make.com](http://make.com/))과 비슷하지만, **오픈소스**이기 때문에 **자체 서버에 설치해서 자유롭게 사용**할 수 있습니다.
+
+---
+
+### 주요 특징:
+
+- **노코드 기반**: 블록을 드래그 앤 드롭해서 워크플로우를 구성.
+- **100개 이상 서비스 지원**: 이메일, Slack, Google Sheets, MySQL 등과 연결 가능.
+- **조건 분기, 루프 등 고급 로직** 지원.
+- **자체 호스팅 가능**: Docker 등을 활용해 직접 설치 가능.
+- **무료**로 대부분의 기능 사용 가능 (유료 SaaS도 있음).
+
+### 예시:
+
+- Gmail에서 특정 메일이 오면 자동으로 Google Sheets에 내용 기록.
+- Shopify 주문 발생 시 Slack에 알림 전송.
+- 일정 시간마다 API에서 데이터를 받아서 데이터베이스에 저장.
+
+---
+
+## ✅ Docker란?
+
+**Docker**는 응용 프로그램을 **컨테이너(container)** 라는 독립된 환경에서 실행할 수 있게 해주는 툴입니다. 일종의 **가상화 기술**이지만, 더 가볍고 빠릅니다.
+
+### 주요 개념:
+
+- **이미지(Image)**: 실행할 프로그램과 그 환경이 포함된 파일.
+- **컨테이너(Container)**: 이미지가 실행되는 실제 인스턴스.
+- **Dockerfile**: 이미지를 만들기 위한 설정 파일.
+- **Docker Hub**: 이미지 저장소(예: `n8nio/n8n`).
+
+### 왜 Docker를 쓰나?
+
+- 어떤 환경에서도 **일관되게 실행** 가능.
+- 설치가 간단함: `docker run ...` 한 줄이면 실행됨.
+- 여러 앱을 **서로 격리**해서 동시에 실행 가능.
+
+---
+
+### 알아두면 좋을 내용
 
 - Zepier
     
@@ -239,7 +279,6 @@ Webhook 연동 | API 없이도 외부 시스템과 연동 가능
     > 
     > - 시각적으로 프로세스를 설계할 수 있어 **데이터 흐름이 복잡한 자동화에 최적**
     > - Zapier보다 **더 세밀한 제어**와 **다단계 처리**가 가능
-
 - Zepier & InteIntegromat(현 [Make.com](http://make.com/)) 요약
     
     ## ✅ Zapier vs [Make.com](http://make.com/) 요약 비교표
@@ -272,41 +311,4 @@ Webhook 연동 | API 없이도 외부 시스템과 연동 가능
         > 
         > 
         > 예: 필터링 → 조건 분기 → 루프 → PDF 생성 → 이메일 발송 등
-        > 
-
----
-
-### 주요 특징:
-
-- **노코드 기반**: 블록을 드래그 앤 드롭해서 워크플로우를 구성.
-- **100개 이상 서비스 지원**: 이메일, Slack, Google Sheets, MySQL 등과 연결 가능.
-- **조건 분기, 루프 등 고급 로직** 지원.
-- **자체 호스팅 가능**: Docker 등을 활용해 직접 설치 가능.
-- **무료**로 대부분의 기능 사용 가능 (유료 SaaS도 있음).
-
-### 예시:
-
-- Gmail에서 특정 메일이 오면 자동으로 Google Sheets에 내용 기록.
-- Shopify 주문 발생 시 Slack에 알림 전송.
-- 일정 시간마다 API에서 데이터를 받아서 데이터베이스에 저장.
-
----
-
-## ✅ Docker란?
-
-**Docker**는 응용 프로그램을 **컨테이너(container)** 라는 독립된 환경에서 실행할 수 있게 해주는 툴입니다. 일종의 **가상화 기술**이지만, 더 가볍고 빠릅니다.
-
-### 주요 개념:
-
-- **이미지(Image)**: 실행할 프로그램과 그 환경이 포함된 파일.
-- **컨테이너(Container)**: 이미지가 실행되는 실제 인스턴스.
-- **Dockerfile**: 이미지를 만들기 위한 설정 파일.
-- **Docker Hub**: 이미지 저장소(예: `n8nio/n8n`).
-
-### 왜 Docker를 쓰나?
-
-- 어떤 환경에서도 **일관되게 실행** 가능.
-- 설치가 간단함: `docker run ...` 한 줄이면 실행됨.
-- 여러 앱을 **서로 격리**해서 동시에 실행 가능.
-
----
+        >
