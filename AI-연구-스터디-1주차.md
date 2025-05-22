@@ -36,7 +36,7 @@
 <li>여러 앱을 <strong>서로 격리</strong>해서 동시에 실행 가능.</li>
 </ul>
 <hr>
-<h3>알아두면 좋을 내용</h3>
+<h3>📌 알아두면 좋을 내용</h3>
 <ul>
 <li>
 <p>Zepier</p>
@@ -94,7 +94,7 @@ Webhook 연동 | API 없이도 외부 시스템과 연동 가능
 </ul>
 </li>
 </ul>
-<!-- notionvc: b4d0e2c6-14f4-4897-81e0-5d3bcdd93dd3 --><!--EndFragment-->
+<!-- notionvc: cbd3e3d0-f718-41e5-bff6-391e10b7840d --><!--EndFragment-->
 </body>
 </html>## ⚙️ n8n이란?
 
@@ -137,7 +137,7 @@ Webhook 연동 | API 없이도 외부 시스템과 연동 가능
 
 ---
 
-### 알아두면 좋을 내용
+### 📌 알아두면 좋을 내용
 
 - Zepier
     
