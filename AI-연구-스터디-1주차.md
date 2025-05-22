@@ -9,7 +9,7 @@
 </li>
 <li>
 <p>Zepier</p>
-<p>Zapier에서 자동화된 작업 단위를 **“Zap”**이라고 부릅니다.</p>
+<p>Zapier에서 자동화된 작업 단위를 ‘Zap’ 이라고 부릅니다.</p>
 <ul>
 <li>하나의 Zap은 두 가지 구성요소로 이루어져 있습니다:
 <ul>
@@ -95,7 +95,7 @@ Webhook 연동 | API 없이도 외부 시스템과 연동 가능
 <li>여러 앱을 <strong>서로 격리</strong>해서 동시에 실행 가능.</li>
 </ul>
 <hr>
-<!-- notionvc: 3bbfe07e-8d7e-4b21-8d22-debada16bcd4 --><!--EndFragment-->
+<!-- notionvc: a0c30cf1-d35c-45ad-adda-24b9686ecfd2 --><!--EndFragment-->
 </body>
 </html>### n8n & Docker의 개념 정리
 
@@ -107,7 +107,7 @@ Webhook 연동 | API 없이도 외부 시스템과 연동 가능
 
 - Zepier
     
-    Zapier에서 자동화된 작업 단위를 **“Zap”**이라고 부릅니다.
+    Zapier에서 자동화된 작업 단위를 ‘Zap’ 이라고 부릅니다.
     
     - 하나의 Zap은 두 가지 구성요소로 이루어져 있습니다:
         - **Trigger(트리거)**: 어떤 앱에서 특정 이벤트가 발생하면
