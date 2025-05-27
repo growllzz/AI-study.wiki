@@ -53,7 +53,7 @@
     - 설치가 완료가 된 후, 다시 시작을 누르니 재부팅이 됨
     - 동시에 다른 작업을 실행 중이라면, 모든 작업을 저장 및 종료을 한 후 다시 시작을 누르는 것을 권장
     
-    1-1. 설치 중 오류 발생(WSL2설치 관련)
+    1-1. 설치 중 오류 발생(WSL설치 관련)
     
     - docker 설치 후, 실행
     - 그러나, WSL 엄데이트를 실패했다는 팝업창이 뜨며, 실행이 되지 않음
@@ -64,15 +64,11 @@
     
 ![powrshell update](https://github.com/user-attachments/assets/d5f957a5-77f9-443d-814e-49e101b24476)
     
-     - Window PowerShell 관리자 창을 실행 후, **wsl --update**를 입력하여 실행하여 문제를 해결
+    - Window PowerShell 관리자 창을 실행 후, **wsl --update**를 입력하여 실행하여 문제를 해결
 
     1-3. 설치 확인
 
-     - cmd 창을 실행하여 docker를 입력
-
-    1-3. 설치 확인
-
-     - cmd 창을 실행하여 docker를 입력
+    - cmd 창을 실행하여 docker를 입력
 
 ![docker cmd](https://github.com/user-attachments/assets/ae9fbc92-ef26-41e3-a9bb-0eff82cd5d56)
 
