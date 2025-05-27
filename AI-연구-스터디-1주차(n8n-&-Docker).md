@@ -66,9 +66,11 @@
     
     - Window PowerShell 관리자 창을 실행 후, **wsl --update**를 입력하여 실행하여 문제를 해결
 
+
     1-3. 설치 확인
 
     - cmd 창을 실행하여 docker를 입력
+
 
 ![docker cmd](https://github.com/user-attachments/assets/ae9fbc92-ef26-41e3-a9bb-0eff82cd5d56)
 
