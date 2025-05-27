@@ -53,53 +53,23 @@
     - 설치가 완료가 된 후, 다시 시작을 누르니 재부팅이 됨
     - 동시에 다른 작업을 실행 중이라면, 모든 작업을 저장 및 종료을 한 후 다시 시작을 누르는 것을 권장
     
-    1-1. 설치 중 오류 발생(WSL설치 관련)
+    1-1. 설치 중 오류 발생(WSL2설치 관련)
     
     - docker 설치 후, 실행
     - 그러나, WSL 엄데이트를 실패했다는 팝업창이 뜨며, 실행이 되지 않음
     
     1-2. 해결 과정
-
+    
     - 참고 링크([[https://github.com/tacoya03/AI-Study_Group/wiki/1주차_Docker와-n8n#-도커-셋팅-방법](https://github.com/tacoya03/AI-Study_Group/wiki/1%EC%A3%BC%EC%B0%A8_Docker%EC%99%80-n8n#-%EB%8F%84%EC%BB%A4-%EC%85%8B%ED%8C%85-%EB%B0%A9%EB%B2%95)](https://github.com/tacoya03/AI-Study_Group/wiki/1%EC%A3%BC%EC%B0%A8_Docker%EC%99%80-n8n#-%EB%8F%84%EC%BB%A4-%EC%85%8B%ED%8C%85-%EB%B0%A9%EB%B2%95))
+    
+    ![powrshell update.png](attachment:ef32177a-918f-4eaa-853d-5501883b5bce:powrshell_update.png)
+    
+    - Window PowerShell 관리자 창을 실행 후, **wsl --update**를 입력하여 실행하여 문제를 해결
 
-![powrshell update](https://github.com/user-attachments/assets/2529fec7-f00c-4b54-a5f6-84d6acf7cc4f)
+ 1-3. 설치 확인
 
-    - Window PowerShell 관리자 창을 실행 후, wsl --update를 입력하여 실행하여 문제를 해결
+- cmd 창을 실행하여 docker를 입력
 
-    1-3. 설치 확인
+![image.png](attachment:5d7dafa8-edf6-43b8-9990-92eb6839335b:image.png)
 
-    - cmd 창을 실행하여 docker를 입력
-
-![Image](https://github.com/user-attachments/assets/09cb2e63-528c-4b19-b369-9380fe5d669a)
-
-   → 위의 사진처럼 실행이 된다면, Docker Desktop 설치 완료
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+ → 위의 사진처럼 실행이 된다면, Docker Desktop 설치 완료
