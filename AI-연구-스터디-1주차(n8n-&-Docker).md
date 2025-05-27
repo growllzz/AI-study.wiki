@@ -39,7 +39,13 @@
 
 ---
 
-## ⚒️ 현재 진행 상황
+## **⚒️ 현재 진행 상황**
+
+[[docker 설치 참고 링크](https://herojoon-dev.tistory.com/254)](https://herojoon-dev.tistory.com/254)
+
+[[n8n 사용 참고 링크](https://www.magicaiprompts.com/docs/automation/n8n-usage-guide/)](https://www.magicaiprompts.com/docs/automation/n8n-usage-guide/)
+
+[[docker를 이용한 n8n 사용 참고 링크](https://herojoon-dev.tistory.com/248)](https://herojoon-dev.tistory.com/248)
 
 ### docker 설치
 
@@ -51,5 +57,16 @@
     
     - docker 설치 후, 실행
     - 그러나, WSL 엄데이트를 실패했다는 팝업창이 뜨며, 실행이 되지 않음
+    
+    1-2. 해결 과정
+    
+    - 참고 링크([[https://github.com/tacoya03/AI-Study_Group/wiki/1주차_Docker와-n8n#-도커-셋팅-방법](https://github.com/tacoya03/AI-Study_Group/wiki/1%EC%A3%BC%EC%B0%A8_Docker%EC%99%80-n8n#-%EB%8F%84%EC%BB%A4-%EC%85%8B%ED%8C%85-%EB%B0%A9%EB%B2%95)](https://github.com/tacoya03/AI-Study_Group/wiki/1%EC%A3%BC%EC%B0%A8_Docker%EC%99%80-n8n#-%EB%8F%84%EC%BB%A4-%EC%85%8B%ED%8C%85-%EB%B0%A9%EB%B2%95))
+    - Window PowerShell 관리자 창을 실행 후, wsl --update를 입력하여 실행하여 문제를 해결
 
-       → 오류 해결을 위해 해결 방법을 찾는 중
+1-3. 설치 확인
+
+- cmd 창을 실행하여 docker를 입력
+
+![image.png](attachment:5d7dafa8-edf6-43b8-9990-92eb6839335b:image.png)
+
+ → 위의 사진처럼 실행이 된다면, Docker Desktop 설치 완료
