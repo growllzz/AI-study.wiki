@@ -64,6 +64,7 @@
     
 ![powrshell update](https://github.com/user-attachments/assets/d5f957a5-77f9-443d-814e-49e101b24476)
     
+
     - Window PowerShell 관리자 창을 실행 후, **wsl --update**를 입력하여 실행하여 문제를 해결
 
 
