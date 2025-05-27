@@ -66,7 +66,7 @@
 
 1-3. 설치 확인
 
-    -  cmd 창을 실행하여 docker를 입력
+    - cmd 창을 실행하여 docker를 입력
 
 ![Image](https://github.com/user-attachments/assets/09cb2e63-528c-4b19-b369-9380fe5d669a)
 
