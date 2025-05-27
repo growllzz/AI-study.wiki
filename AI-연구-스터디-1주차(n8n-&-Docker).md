@@ -62,7 +62,7 @@
     
     - 참고 링크([[https://github.com/tacoya03/AI-Study_Group/wiki/1주차_Docker와-n8n#-도커-셋팅-방법](https://github.com/tacoya03/AI-Study_Group/wiki/1%EC%A3%BC%EC%B0%A8_Docker%EC%99%80-n8n#-%EB%8F%84%EC%BB%A4-%EC%85%8B%ED%8C%85-%EB%B0%A9%EB%B2%95)](https://github.com/tacoya03/AI-Study_Group/wiki/1%EC%A3%BC%EC%B0%A8_Docker%EC%99%80-n8n#-%EB%8F%84%EC%BB%A4-%EC%85%8B%ED%8C%85-%EB%B0%A9%EB%B2%95))
     
-    ![powrshell update.png](attachment:ef32177a-918f-4eaa-853d-5501883b5bce:powrshell_update.png)
+![powrshell update](https://github.com/user-attachments/assets/d5f957a5-77f9-443d-814e-49e101b24476)
     
     - Window PowerShell 관리자 창을 실행 후, **wsl --update**를 입력하여 실행하여 문제를 해결
 
@@ -70,6 +70,6 @@
 
 - cmd 창을 실행하여 docker를 입력
 
-![image.png](attachment:5d7dafa8-edf6-43b8-9990-92eb6839335b:image.png)
+![docker cmd](https://github.com/user-attachments/assets/ae9fbc92-ef26-41e3-a9bb-0eff82cd5d56)
 
  → 위의 사진처럼 실행이 된다면, Docker Desktop 설치 완료
