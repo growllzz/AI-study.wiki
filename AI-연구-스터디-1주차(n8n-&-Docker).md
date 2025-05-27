@@ -59,11 +59,10 @@
     - 그러나, WSL 엄데이트를 실패했다는 팝업창이 뜨며, 실행이 되지 않음
     
     1-2. 해결 과정
-    
-    - 참고 링크([[https://github.com/tacoya03/AI-Study_Group/wiki/1주차_Docker와-n8n#-도커-셋팅-방법](https://github.com/tacoya03/AI-Study_Group/wiki/1%EC%A3%BC%EC%B0%A8_Docker%EC%99%80-n8n#-%EB%8F%84%EC%BB%A4-%EC%85%8B%ED%8C%85-%EB%B0%A9%EB%B2%95)](https://github.com/tacoya03/AI-Study_Group/wiki/1%EC%A3%BC%EC%B0%A8_Docker%EC%99%80-n8n#-%EB%8F%84%EC%BB%A4-%EC%85%8B%ED%8C%85-%EB%B0%A9%EB%B2%95))
-    
 
-![powrshell update](https://github.com/user-attachments/assets/67231ef1-60a1-41ac-9539-e76401a55aba)
+    - 참고 링크([[https://github.com/tacoya03/AI-Study_Group/wiki/1주차_Docker와-n8n#-도커-셋팅-방법](https://github.com/tacoya03/AI-Study_Group/wiki/1%EC%A3%BC%EC%B0%A8_Docker%EC%99%80-n8n#-%EB%8F%84%EC%BB%A4-%EC%85%8B%ED%8C%85-%EB%B0%A9%EB%B2%95)](https://github.com/tacoya03/AI-Study_Group/wiki/1%EC%A3%BC%EC%B0%A8_Docker%EC%99%80-n8n#-%EB%8F%84%EC%BB%A4-%EC%85%8B%ED%8C%85-%EB%B0%A9%EB%B2%95))
+
+![powrshell update](https://github.com/user-attachments/assets/2529fec7-f00c-4b54-a5f6-84d6acf7cc4f)
 
     - Window PowerShell 관리자 창을 실행 후, **wsl --update**를 입력하여 실행하여 문제를 해결
 
