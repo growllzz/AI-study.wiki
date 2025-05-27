@@ -64,9 +64,9 @@
 
 ![powrshell update](https://github.com/user-attachments/assets/2529fec7-f00c-4b54-a5f6-84d6acf7cc4f)
 
-    - Window PowerShell 관리자 창을 실행 후, **wsl --update**를 입력하여 실행하여 문제를 해결
+    - Window PowerShell 관리자 창을 실행 후, wsl --update를 입력하여 실행하여 문제를 해결
 
-    1-2. 설치 확인
+    1-3. 설치 확인
 
     - cmd 창을 실행하여 docker를 입력
 
