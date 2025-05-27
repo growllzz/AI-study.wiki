@@ -62,6 +62,9 @@
     
     - 참고 링크([[https://github.com/tacoya03/AI-Study_Group/wiki/1주차_Docker와-n8n#-도커-셋팅-방법](https://github.com/tacoya03/AI-Study_Group/wiki/1%EC%A3%BC%EC%B0%A8_Docker%EC%99%80-n8n#-%EB%8F%84%EC%BB%A4-%EC%85%8B%ED%8C%85-%EB%B0%A9%EB%B2%95)](https://github.com/tacoya03/AI-Study_Group/wiki/1%EC%A3%BC%EC%B0%A8_Docker%EC%99%80-n8n#-%EB%8F%84%EC%BB%A4-%EC%85%8B%ED%8C%85-%EB%B0%A9%EB%B2%95))
     
+
+![powrshell update](https://github.com/user-attachments/assets/67231ef1-60a1-41ac-9539-e76401a55aba)
+
     - Window PowerShell 관리자 창을 실행 후, **wsl --update**를 입력하여 실행하여 문제를 해결
 
     1-3. 설치 확인
